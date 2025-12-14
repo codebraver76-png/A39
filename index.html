@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flex and Grid Layout</title>
+  <style>
+
+
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    .sidebar {
+      display: flex;
+      width: 20%;
+      background-color: #dcdcdc;
+      padding: 20px;
+      border-radius: 20px;
+     height: 20px;
+    justify-content: space-around;
+    }
+
+    .middle {
+      width: 60%;
+      display: grid;
+      grid-template-columns:1fr 1fr 1fr;
+      grid-template-rows:1fr 1fr 1fr;
+      gap: 10px;
+      padding: 20px;
+      background-color: #000000;
+    }
+
+    .box {
+      background-color: #3b82f6;
+      color: white;
+      display: flex;
+      align-items:center ;
+      justify-content: center;
+      font-size: 25px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="sidebar">Left</div>
+
+    <div class="middle">
+      <div class="box">1</div>
+      <div class="box">2</div>
+      <div class="box">3</div>
+      <div class="box">4</div>
+      <div class="box">5</div>
+      <div class="box">6</div>
+    </div>
+
+    <div class="sidebar">Right</div>
+  </div>
+
+</body>
+</html>
+
+</body>
+</html>
